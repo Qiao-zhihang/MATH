@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "236e97a5ae1fae9f",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ad8aea6d696e3d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9f30440d0573e8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数列/Gosper裂项法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gosper裂项法"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ec4062dbc7e24738",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7a301c735036e84",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0d8dc49310abc22",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "1a88c6d48e4bf8cc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "45886759513c3370",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fb0fb11319daef8e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffa9396d149b8e22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "275025811ba294f6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "数列/等差数列的求和.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "等差数列的求和 的反向链接列表"
+            }
+          },
+          {
+            "id": "08e8564e61f54958",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "数列/等差数列的求和.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "等差数列的求和 的出链列表"
+            }
+          },
+          {
+            "id": "823a9a4f8436f63d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "319f692cdcd18343",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "56a549b77db37f5a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "数列/等差数列的求和.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "等差数列的求和 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "d9f30440d0573e8f",
+  "lastOpenFiles": [
+    "数列/1.1等差数列.md",
+    "新建文件夹",
+    "数列/Gosper裂项法.md",
+    "数列/3.1等差乘等比型数列求和.md",
+    "数列/2.2等比数列的求和.md",
+    "数列/2.1等比数列.md",
+    "数列/1.2等差数列的求和.md",
+    "数列/等差数列求和三种形式.md",
+    "test",
+    "数列/差分与递推比.md",
+    "未命名.md",
+    "数列",
+    "欢迎.md"
+  ]
+}
