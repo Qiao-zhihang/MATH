@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6ad8aea6d696e3d0",
+        "id": "705a8effa09d0d19",
         "type": "tabs",
         "children": [
           {
-            "id": "d9f30440d0573e8f",
+            "id": "0518f952700fe27f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数列/Gosper裂项法.md",
+                "file": "数列/5.1an与Sn的关系.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gosper裂项法"
+              "title": "5.1an与Sn的关系"
             }
           }
         ]
@@ -183,15 +183,27 @@
       "bases:新建数据库": false
     }
   },
-  "active": "d9f30440d0573e8f",
+  "active": "0518f952700fe27f",
   "lastOpenFiles": [
+    "solo-intro.html",
+    "数列/0.1数列基本概念.md",
     "数列/1.1等差数列.md",
-    "新建文件夹",
-    "数列/Gosper裂项法.md",
-    "数列/3.1等差乘等比型数列求和.md",
-    "数列/2.2等比数列的求和.md",
-    "数列/2.1等比数列.md",
     "数列/1.2等差数列的求和.md",
+    "数列/0.2数列的递推与通项.md",
+    "数列/8.1数学归纳法.md",
+    "数列/6.2数列的最大项与最小项.md",
+    "数列/7.1一阶线性递推数列.md",
+    "数列/6.1数列的单调性.md",
+    "数列/5.1an与Sn的关系.md",
+    "数列/Gosper裂项法.md",
+    "数列/4.2分组求和与并项求和.md",
+    "5.1an与Sn的关系.md",
+    "数列/4.1裂项相消求和.md",
+    "未命名.base",
+    "数列/2.1等比数列.md",
+    "数列/2.2等比数列的求和.md",
+    "数列/3.1等差乘等比型数列求和.md",
+    "新建文件夹",
     "数列/等差数列求和三种形式.md",
     "test",
     "数列/差分与递推比.md",
